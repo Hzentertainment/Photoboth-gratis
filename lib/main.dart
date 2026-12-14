@@ -155,7 +155,6 @@ class ResultPage extends StatelessWidget {
 
   Future<void> _save(BuildContext context) async {
     try {
-      await Gal.requestAccess();
       await Gal.putImage(path);
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
